@@ -26,14 +26,14 @@ The demo plan (`10-demo-plan.md`) broken into small chunks. Each chunk fits in o
 
 ## Phase 0: Set up
 
-- [ ] **P0-01 (J)** Install Godot 4 (standard build). Tell Claude the exact version number.
-- [ ] **P0-02 (C)** Create the `godot/` project: folders, `.gitignore`, `CREDITS.md`, config resource (NF-03), an empty main scene that runs. *Done when:* Jack opens it and presses play with no errors.
+- [ ] **P0-01 (J)** Install Godot 4 (standard build). Tell Claude the exact version number. *Note:* the project is written for 4.7.2, the newest stable release on 2026-11-15.
+- [~] **P0-02 (C)** Create the `godot/` project: folders, `.gitignore`, `CREDITS.md`, config resource (NF-03), an empty main scene that runs. *Done when:* Jack opens it and presses play with no errors. *Status:* Built in `godot/`. Not yet opened in Godot: Claude's session could not run the engine. Left: Jack opens it and presses play.
 - [ ] **P0-03 (J)** Work through the official Godot 3D tutorial ("Your first 3D game"). Optional but useful.
 
 ## Phase 1: One fare that feels great
 
-- [ ] **P1-01 (C+J)** Greybox street: one straight road with pavements and a junction, made from simple shapes. A free camera to look around. *Done when:* it runs and looks like a street.
-- [ ] **P1-02 (C+J)** Cab driving: port the driving model from `poc/` (accelerate, brake, reverse, steer, collisions). Chase camera. *Done when:* Jack says the handling feels right. Expect a few tuning rounds.
+- [~] **P1-01 (C+J)** Greybox street: one straight road with pavements and a junction, made from simple shapes. A free camera to look around. *Done when:* it runs and looks like a street. *Status:* Built: main road, side road, junction, pavements, buildings, lamp posts, free camera on F. Left: Jack's check.
+- [~] **P1-02 (C+J)** Cab driving: port the driving model from `poc/` (accelerate, brake, reverse, steer, collisions). Chase camera. *Done when:* Jack says the handling feels right. Expect a few tuning rounds. *Status:* Built: driving model ported, chase camera, numbers in the config resource. Left: Jack's handling notes and tuning rounds.
 - [ ] **P1-03 (C)** Night lighting: sodium street lamps as real lights, dark sky, fog, tone mapping and bloom.
 - [ ] **P1-04 (C)** Wet road: reflections and puddles. Rain particles.
 - [ ] **P1-05 (C+J)** Cab interior: driver's-seat camera, dashboard, steering wheel that turns, look around by mouse and right stick.

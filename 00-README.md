@@ -1,8 +1,8 @@
 # Night Fare: Project Knowledge Base
 
 **Working title:** Night Fare [Confirmed], a work in progress and open to change. (The repo is game-code-taxi.)
-**Stage:** Planning the Steam demo. A browser proof of concept is built (`poc/`). The horror story is shelved and archived as a future development.
-**Last updated:** 2026-11-13
+**Stage:** Building the Steam demo in Godot (`godot/`), phase 1. A browser proof of concept is built (`poc/`). The horror story is shelved and archived as a future development.
+**Last updated:** 2026-11-15
 **Engine:** Godot 4 for the demo and full game [Confirmed]. The proof of concept is a browser build (Three.js).
 
 ## How to use this knowledge base
@@ -24,6 +24,7 @@
 | `09-progression.md` | XP, level pacing, skill tree rules, Cab items |
 | `10-demo-plan.md` | Plan for a Steam demo: research, scope, free assets, phases |
 | `11-backlog.md` | Demo work in small chunks, with requirements and status |
+| `godot/` | The Godot project for the demo. See `godot/README.md` |
 | `poc/` | The playable browser proof of concept |
 | `archive/horror-story/` | The old horror story files, including the old loan-shark POC brief |
 
